@@ -1,0 +1,97 @@
+:root {
+    --orange: hsl(25, 97%, 53%);
+    --white: hsl(0, 0%, 100%);
+    --light-grey: hsl(217, 12%, 63%);
+    --dark-blue: hsl(213, 19%, 18%);
+    --very-dark-blue: hsl(216, 12%, 8%);
+}
+
+body {
+    background-color: var(--very-dark-blue);
+    font-family: 'Overpass', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: var(--dark-blue);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 350px;
+    text-align: center;
+}
+
+.card h1, .card p { text-align: left; }
+
+.star-icon {
+    background-color: #262f38;
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 { color: var(--white); font-size: 1.5rem; }
+
+p { color: var(--light-grey); font-size: 0.9rem; line-height: 1.5; }
+
+.rating-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+}
+
+.rate-btn {
+    background-color: #262f38;
+    color: var(--light-grey);
+    border: none;
+    width: 45px; height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rate-btn:hover { background-color: var(--orange); color: white; }
+.rate-btn:focus { background-color: var(--light-grey); color: white; }
+
+.submit-btn {
+    background-color: var(--orange);
+    color: white;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit-btn:hover { background-color: white; color: var(--orange); }
+
+.hidden { display: none; }
+
+.selection-badge {
+    background-color: #262f38;
+    color: var(--orange);
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 20px 0;
+    font-size: 0.9rem;
+}
+
+#thank-you-state h1, #thank-you-state p { text-align: center; }
+.attribution {
+    position: absolute;
+    bottom: 10px;
+    font-size: 0.8rem;
+    color: var(--light-grey);
+}
+@media screen and (max-width: 400px) {
+    .card { padding: 20px; }    
+    
+    
+}
